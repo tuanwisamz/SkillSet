@@ -8,7 +8,7 @@
 - Version: 4.13.21 (release tag `skill-v4.13.21`)
 - Commit: `2160106898cabc7f9ba307d0dc02f1facd055cd2` (2026-12-24)
 - Downloaded: 2026-12-27
-- Local changes: added `LICENSE` and `NOTICE.md` from the repo root
+- Local changes: added `README.md`, `LICENSE` and `NOTICE.md` from the repo root
 
 ## Check for updates
 

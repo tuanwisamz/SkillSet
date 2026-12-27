@@ -8,7 +8,7 @@
 - Version: 5.1.2
 - Commit: `d95277f2d684b4004383158cd71772e82dfd5cdb`
 - Downloaded: 2026-12-27
-- Local changes: added `LICENSE` from the repo root
+- Local changes: added `README.md` and `LICENSE` from the repo root
 
 ## Check for updates
 
