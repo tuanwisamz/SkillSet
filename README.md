@@ -10,3 +10,7 @@ AI skills folder grouped by category.
 ## Add a skill
 
 Follow the structure and rules in [AGENTS.md](AGENTS.md).
+
+## Update an online skill
+
+Skills taken from GitHub have a `SOURCE.md` with the repo link, the version and an update log.
